@@ -134,10 +134,8 @@ selscan_ihs_filt[, OUTLIER := score > selscan_ihs_thresh]
 # Create a temporary directory for chromosome VCFs.
 dir.create("R/tmp", showWarnings = FALSE)
 
-# Set number of SNPs per window and BCF input.
+# Set BCF input for Nei's haplotype diversity scan.
 pedig_ba_bcf  <- "data/pedigree/inputs/acultivar_basnpsmaf.bcf.gz"
-win_snps_gw   <- 100L
-step_snps_gw  <-  50L
 
 # Get the founder IDs from the key file.
 founder_ids_gw  <-
@@ -180,12 +178,10 @@ selscan_nei <- rbindlist(
       gt_chr <- extract.gt(vcf, element = "GT", as.numeric = FALSE)
       pos_chr <- as.integer(vcf@fix[, "POS"])
 
-      # Print progress.
       print(paste("VCF for", chr, "read"))
 
-      # If there are fewer SNPs in the chromosome than
-      # the window size, skip it.
-      if (nrow(gt_chr) < win_snps_gw) return(NULL)
+      # If there are no SNPs on the chromosome, skip it.
+      if (length(pos_chr) == 0L) return(NULL)
 
       # Set missing genotypes.
       is_missing <- is.na(gt_chr) | gt_chr %in% c(".", "./.", ".|.")
@@ -199,25 +195,30 @@ selscan_nei <- rbindlist(
       )
       storage.mode(gt_dos) <- "integer"
 
-      # Print progress.
       print("gt_dos calculated")
 
       # Get the genotype dose for founders and cultivars.
       gt_f <- gt_dos[, colnames(gt_dos) %in% founder_ids_gw,  drop = FALSE]
       gt_c <- gt_dos[, colnames(gt_dos) %in% cultivar_ids_gw, drop = FALSE]
 
-      # The starts are from SNP 1 to the last SNP - window size, by step size.
-      starts <- seq(1L, nrow(gt_dos) - win_snps_gw + 1L, by = step_snps_gw)
+      # bp-based window starts, matching the AF test's windowing scheme.
+      win_starts <- seq(0L, max(pos_chr), by = step_size)
 
-      # Calculate Nei's haplotype diversity for founders and cultivars in each
-      # window using the functions defined in the env file.
-      rbindlist(lapply(starts, function(s) {
-        idx <- s:(s + win_snps_gw - 1L)
+      # Calculate Nei's haplotype diversity for founders and cultivars in
+      # each bp window.
+      rbindlist(lapply(win_starts, function(ws) {
+
+        we  <- ws + window_size - 1L
+        idx <- which(pos_chr >= ws & pos_chr <= we)
+
+        # Skip windows with too few SNPs to compute diversity.
+        if (length(idx) < 10L) return(NULL)
+
         data.table(
           CHROM = chr,
           POS = as.integer(median(pos_chr[idx])),
-          WIN_START = pos_chr[idx[1]],
-          WIN_END = pos_chr[idx[length(idx)]],
+          WIN_START = ws,
+          WIN_END = we,
           DIV_FOUNDER  = nei_hap_div(make_haps(gt_f, idx)),
           DIV_CULTIVAR = nei_hap_div(make_haps(gt_c, idx))
         )
@@ -325,9 +326,9 @@ add_poscum <- function(dt, start_col) {
 # They should contain CHROM, POS, STAT, WIN_START, WIN_END, TEST
 # The plot is faceted using TEST.
 selscan_af_plot <-
-  selscan_af |>
-  select(CHROM, POS, STAT = DEVIATION) |>
-  mutate(TEST = "AF", WIN_START = POS, WIN_END = POS)
+  selscan_af_windev |>
+  select(CHROM, WIN_START, WIN_END, STAT = MAX_DEVIATION) |>
+  mutate(TEST = "AF", POS = round((WIN_START + WIN_END) / 2))
 
 selscan_ihs_plot <-
   selscan_ihs |>
@@ -441,6 +442,28 @@ setorder(combined_plot, TEST, COLOUR_GRP)
 
 dir.create("R/plots", showWarnings = FALSE)
 
+# Add vertical lines to the plot to indicate the regions on
+# A08 and C07.
+all_tests <- unique(combined_plot$TEST)
+plot_rects <-
+  combined_plot |>
+  filter(
+    CHROM %in% c("A08", "C07") &
+      CATEGORY %in% c("AF + Nei", "AF + Nei + iHS")
+  ) |>
+  group_by(CHROM) |>
+  summarise(
+    MIN_START = min(WIN_START),
+    MAX_END   = max(WIN_END),
+    OFFSET    = OFFSET[1],
+    .groups = "drop"
+  ) |>
+  tidyr::crossing(TEST = all_tests) |>
+  mutate(
+    XMIN = MIN_START + OFFSET,
+    XMAX = MAX_END + OFFSET
+  )
+
 p1 <-
   ggplot(
     combined_plot,
@@ -448,11 +471,20 @@ p1 <-
       x = POS_CUM, y = STAT, colour = COLOUR_GRP
     )
   ) +
-  geom_point(size = 3, alpha = 0.6) +
-  scale_colour_manual(values = c(
-    "bg1" = "black", "bg2" = "grey60",
-    "AF + Nei" = "goldenrod2", "AF + Nei + iHS" = "purple"
-  )) +
+  geom_rect(
+    data = plot_rects,
+    aes(xmin = XMIN, xmax = XMAX, ymin = -Inf, ymax = Inf),
+    inherit.aes = FALSE,
+    fill = "darkred", alpha = 0.15
+  ) +
+  geom_point(size = 1, alpha = 0.4) +
+  scale_colour_manual(
+    values = c(
+      "bg1" = "grey75", "bg2" = "grey90",
+      "AF + Nei" = "#E69F00", "AF + Nei + iHS" = "#0072B2"
+    ),
+    breaks = c("AF + Nei", "AF + Nei + iHS")
+  ) +
   facet_wrap(~TEST, ncol = 1, scales = "free_y", strip.position = "left") +
   scale_x_continuous(breaks = chrom_mids$MID, labels = chrom_mids$CHROM) +
   labs(x = NULL, y = NULL, colour = NULL) +
@@ -464,16 +496,26 @@ p1 <-
   )
 
 ggsave(
-  "R/plots/f3a_selscan.svg", p1,
-  width = 8, height = 4,
-  device = "svg"
-)
-
-ggsave(
   "R/plots/f3a_selscan.png", p1,
-  width = 270, height = 100, units = "mm", dpi = 600
+  width = 205, height = 90, units = "mm", dpi = 600
 )
 
+# Write out the two regions to inspect what genes reside within them.
+write.table(
+  file = "data/pedigree/out/selscan_a8_c7_consensus.bed",
+  x = plot_rects |>
+    select(CHROM, MIN_START, MAX_END) |>
+    unique(),
+  sep = "\t",
+  quote = FALSE
+)
+
+# Then make a plot of founder vs cultivar diversity.
+p2 <-
+  ggplot(
+    selscan_nei |>
+      filter(CHROM %in% c("A08", "C07"))
+  )
 # --- 5. Build each panel. ---
 
 p_af <-

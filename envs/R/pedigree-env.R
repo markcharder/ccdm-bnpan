@@ -11,7 +11,7 @@ require(reshape2)
 require(ragg)
 
 # Base ggplot theme.
-ggbase_theme <- function(base_size = 11) {
+ggbase_theme <- function(base_size = 9) {
   theme_classic(base_size = base_size) %+replace%
     theme(
       axis.text.x = element_text(size = rel(0.9)),
