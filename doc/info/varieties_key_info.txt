@@ -1,0 +1,426 @@
+ID in BCF file	Name in seed collection	Name in this study	Accession in seed collection	Type	Seed collection
+V24SR	Nugget	Nugget	BnASSYST-279	Argentine	ASSYST
+V53SR	Golden	Golden	BnASSYST-332	Argentine	ASSYST
+V284SR	Tanka	Tanka-1	BnASSYST-381	Argentine	ASSYST
+V15SR	N01D-1330	N01D-1330	BnASSYST-258	Australian BL	ASSYST
+V101SR	AST TL 7042F	AST TL 7042F	AGG95712BRAS1	Australian BL	Australian Grains Genebank
+V102SR	LAND-06-D-C-052.1	LAND-06-D-C-052.1	AGG95716BRAS1	Australian BL	Australian Grains Genebank
+V117SR	CANADA (NY)	CANADA (NY)	AGG93031BRAS1	Australian BL	Australian Grains Genebank
+V118SR	BLN 273	BLN 273	AGG93058BRAS2	Australian BL	Australian Grains Genebank
+V119SR	RX5S	RX5S	AGG93090BRAS2	Australian BL	Australian Grains Genebank
+V120SR	RZ5	RZ5	AGG93096BRAS2	Australian BL	Australian Grains Genebank
+V121SR	RZ6	RZ6	AGG93097BRAS2	Australian BL	Australian Grains Genebank
+V132SR	NK 100	NK 100	AGG90626BRAS1	Australian BL	Australian Grains Genebank
+V133SR	NK 20	NK 20	AGG90627BRAS1	Australian BL	Australian Grains Genebank
+V134SR	NK 300	NK 300	AGG90628BRAS1	Australian BL	Australian Grains Genebank
+V135SR	NK 400	NK 400	AGG90629BRAS1	Australian BL	Australian Grains Genebank
+V136SR	NK 50	NK 50	AGG90630BRAS1	Australian BL	Australian Grains Genebank
+V137SR	NK 600	NK 600	AGG90631BRAS1	Australian BL	Australian Grains Genebank
+V145SR	K 75G-370	K 75G-370	AGG90590BRAS1	Australian BL	Australian Grains Genebank
+V146SR	K 75G-375	K 75G-375	AGG90591BRAS1	Australian BL	Australian Grains Genebank
+V147SR	K 75G-388	K 75G-388	AGG90592BRAS1	Australian BL	Australian Grains Genebank
+V148SR	K 75G-8553	K 75G-8553	AGG90593BRAS1	Australian BL	Australian Grains Genebank
+V150SR	M 57	M 57	AGG90606BRAS1	Australian BL	Australian Grains Genebank
+V153SR	OPAVA	Opava	AGG92081BRAS3	Australian BL	Australian Grains Genebank
+V157SR	991	991	AGG92048BRAS2	Australian BL	Australian Grains Genebank
+V158SR	988	988	AGG92049BRAS2	Australian BL	Australian Grains Genebank
+V159SR	989	989	AGG92051BRAS2	Australian BL	Australian Grains Genebank
+V160SR	ARGENTINA	Argentina	AGG92052BRAS2	Australian BL	Australian Grains Genebank
+V161SR	MASOWEIKI	Masoweiki	AGG92053BRAS2	Australian BL	Australian Grains Genebank
+V162SR	RZ11	RZ11	AGG93098BRAS2	Australian BL	Australian Grains Genebank
+V169SR	BRONGORO-135/19	BRONGORO-135/19	AGG90534BRAS1	Australian BL	Australian Grains Genebank
+V170SR	BRONGORO-135/4	BRONGORO-135/4	AGG90535BRAS1	Australian BL	Australian Grains Genebank
+V171SR	CRGC 5 ACaacc RC	CRGC 5 ACaacc RC	AGG90547BRAS2	Australian BL	Australian Grains Genebank
+V172SR	CrGC 10 R1aacc	CrGC 10 R1aacc	AGG90549BRAS2	Australian BL	Australian Grains Genebank
+V173SR	CrGC 12 ACaacc	CrGC 12 ACaacc	AGG90550BRAS2	Australian BL	Australian Grains Genebank
+V174SR	CrGC 14 ABaacc	CrGC 14 ABaacc	AGG90551BRAS2	Australian BL	Australian Grains Genebank
+V182SR	5/582N111-4-4-1348	5/582N111-4-4-1348	AGG90454BRAS1	Australian BL	Australian Grains Genebank
+V183SR	50/79N047-5-6041	50/79N047-5-6041	AGG90455BRAS1	Australian BL	Australian Grains Genebank
+V184SR	51/79N047-5-6051	51/79N047-5-6051	AGG90456BRAS1	Australian BL	Australian Grains Genebank
+V185SR	52/79N047-5-6063	52/79N047-5-6063	AGG90457BRAS1	Australian BL	Australian Grains Genebank
+V186SR	53/79N047-5-6074	53/79N047-5-6074	AGG90458BRAS1	Australian BL	Australian Grains Genebank
+V187SR	81N074-1	81N074-1	AGG90494BRAS1	Australian BL	Australian Grains Genebank
+V188SR	81N106-2	81N106-2	AGG90495BRAS2	Australian BL	Australian Grains Genebank
+V189SR	75N070X5N-13	75N070X5N-13	AGG90474BRAS1	Australian BL	Australian Grains Genebank
+V190SR	76N219-395	76N219-395	AGG90475BRAS1	Australian BL	Australian Grains Genebank
+V191SR	76N219-412	76N219-412	AGG90476BRAS1	Australian BL	Australian Grains Genebank
+V192SR	BLN 199	BLN 199	AGG90510BRAS1	Australian BL	Australian Grains Genebank
+V193SR	BLN 200	BLN 200	AGG90511BRAS1	Australian BL	Australian Grains Genebank
+V194SR	81-58410K	81-58410K	AGG90802BRAS1	Australian BL	Australian Grains Genebank
+V195SR	81-58411K	81-58411K	AGG90822BRAS2	Australian BL	Australian Grains Genebank
+V196SR	1/582N111-2-4-1322	1/582N111-2-4-1322	AGG90410BRAS1	Australian BL	Australian Grains Genebank
+V197SR	10/582N105-5-6535	10/582N105-5-6535	AGG90411BRAS2	Australian BL	Australian Grains Genebank
+V198SR	11/582N129-1-4-1511	11/582N129-1-4-1511	AGG90412BRAS1	Australian BL	Australian Grains Genebank
+V199SR	29/79N164-75-DG-4-1734	29/79N164-75-DG-4-1734	AGG90431BRAS1	Australian BL	Australian Grains Genebank
+V200SR	30/79N164-DG-5-6328	30/79N164-DG-5-6328	AGG90433BRAS1	Australian BL	Australian Grains Genebank
+V201SR	31/79N164-76-DG-4-1736	31/79N164-76-DG-4-1736	AGG90434BRAS1	Australian BL	Australian Grains Genebank
+V202SR	4/582N111-5-6596	4/582N111-5-6596	AGG90443BRAS1	Australian BL	Australian Grains Genebank
+V203SR	BLN 1	BLN 1	AGG90507BRAS1	Australian BL	Australian Grains Genebank
+V204SR	BLN 156	BLN 156	AGG90508BRAS1	Australian BL	Australian Grains Genebank
+V205SR	BLN 198	BLN 198	AGG90509BRAS1	Australian BL	Australian Grains Genebank
+V206SR	BLN 201	BLN 201	AGG90512BRAS1	Australian BL	Australian Grains Genebank
+V207SR	BLN 249	BLN 249	AGG90515BRAS2	Australian BL	Australian Grains Genebank
+V208SR	BLN 5	BLN 5	AGG90516BRAS1	Australian BL	Australian Grains Genebank
+V209SR	BLN 70	BLN 70	AGG90517BRAS1	Australian BL	Australian Grains Genebank
+V210SR	BLN 71	BLN 71	AGG90518BRAS1	Australian BL	Australian Grains Genebank
+V211SR	BLN 279	BLN 279	AGG90521BRAS1	Australian BL	Australian Grains Genebank
+V212SR	BLN 287	BLN 287	AGG90522BRAS1	Australian BL	Australian Grains Genebank
+V213SR	BLN 313	BLN 313	AGG90525BRAS1	Australian BL	Australian Grains Genebank
+V214SR	BLN 320	BLN 320	AGG90526BRAS1	Australian BL	Australian Grains Genebank
+V215SR	BLN 322	BLN 322	AGG90527BRAS1	Australian BL	Australian Grains Genebank
+V216SR	BLN 326	BLN 326	AGG90528BRAS1	Australian BL	Australian Grains Genebank
+V217SR	BLN 328	BLN 328	AGG90529BRAS1	Australian BL	Australian Grains Genebank
+V218SR	BLN 329	BLN 329	AGG90530BRAS1	Australian BL	Australian Grains Genebank
+V219SR	BLN 331	BLN 331	AGG90531BRAS1	Australian BL	Australian Grains Genebank
+V220SR	BLN 336	BLN 336	AGG90532BRAS1	Australian BL	Australian Grains Genebank
+V221SR	15/579N048-110-DG-4-1591	15/579N048-110-DG-4-1591	AGG90416BRAS1	Australian BL	Australian Grains Genebank
+V222SR	17/79N003-98-N-4-1679	17/79N003-98-N-4-1679	AGG90418BRAS1	Australian BL	Australian Grains Genebank
+V223SR	2/582N111-5-6566	2/582N111-5-6566	AGG90421BRAS1	Australian BL	Australian Grains Genebank
+V224SR	21/79N003-100-N-4-1696	21/79N003-100-N-4-1696	AGG90423BRAS2	Australian BL	Australian Grains Genebank
+V225SR	23/79N164-DG-5-6288	23/79N164-DG-5-6288	AGG90425BRAS1	Australian BL	Australian Grains Genebank
+V226SR	25/79N164-73-DG-4-1732	25/79N164-73-DG-4-1732	AGG90427BRAS1	Australian BL	Australian Grains Genebank
+V227SR	27/79N164-74-DG-4-1733	27/79N164-74-DG-4-1733	AGG90429BRAS1	Australian BL	Australian Grains Genebank
+V228SR	32/79N164-DG-5-6343	32/79N164-DG-5-6343	AGG90435BRAS1	Australian BL	Australian Grains Genebank
+V229SR	34/79N164-DG-5-6361	34/79N164-DG-5-6361	AGG90437BRAS1	Australian BL	Australian Grains Genebank
+V230SR	36/79N164-DG-5-6385	36/79N164-DG-5-6385	AGG90439BRAS1	Australian BL	Australian Grains Genebank
+V231SR	38/79N024-5-5964	38/79N024-5-5964	AGG90441BRAS1	Australian BL	Australian Grains Genebank
+V232SR	41/79N024-8-4-1770	41/79N024-8-4-1770	AGG90445BRAS1	Australian BL	Australian Grains Genebank
+V233SR	43/79N024-9-4-1782	43/79N024-9-4-1782	AGG90447BRAS1	Australian BL	Australian Grains Genebank
+V234SR	46/79N043-DG-5-6004	46/79N043-DG-5-6004	AGG90450BRAS1	Australian BL	Australian Grains Genebank
+V235SR	47/79N047-173-4-1866	47/79N047-173-4-1866	AGG90451BRAS1	Australian BL	Australian Grains Genebank
+V236SR	48/79N047-5-6013	48/79N047-5-6013	AGG90452BRAS1	Australian BL	Australian Grains Genebank
+V237SR	54/79N048-108-DG-4-1887	54/79N048-108-DG-4-1887	AGG90459BRAS1	Australian BL	Australian Grains Genebank
+V238SR	56/79N124-1-4-2040	56/79N124-1-4-2040	AGG90461BRAS1	Australian BL	Australian Grains Genebank
+V239SR	58/79N171-6-4-2083	58/79N171-6-4-2083	AGG90463BRAS1	Australian BL	Australian Grains Genebank
+V240SR	6/582N111-5-6631	6/582N111-5-6631	AGG90465BRAS1	Australian BL	Australian Grains Genebank
+V241SR	61/79N178-5-6422	61/79N178-5-6422	AGG90467BRAS1	Australian BL	Australian Grains Genebank
+V242SR	7/582N110-1-4-1353	7/582N110-1-4-1353	AGG90468BRAS1	Australian BL	Australian Grains Genebank
+V243SR	73N022-1	73N022-1	AGG90469BRAS1	Australian BL	Australian Grains Genebank
+V244SR	75G-908	75G-908	AGG90470BRAS1	Australian BL	Australian Grains Genebank
+V245SR	75N314-10	75N314-10	AGG90471BRAS1	Australian BL	Australian Grains Genebank
+V246SR	75N070-63	75N070-63	AGG90472BRAS1	Australian BL	Australian Grains Genebank
+V247SR	75N070-X5-N15	75N070-X5-N15	AGG90473BRAS1	Australian BL	Australian Grains Genebank
+V248SR	76N219-9	76N219-9	AGG90478BRAS1	Australian BL	Australian Grains Genebank
+V249SR	79N047-58	79N047-58	AGG90480BRAS1	Australian BL	Australian Grains Genebank
+V250SR	79N047-59	79N047-59	AGG90481BRAS1	Australian BL	Australian Grains Genebank
+V251SR	79N048-11	79N048-11	AGG90482BRAS1	Australian BL	Australian Grains Genebank
+V252SR	81-58412K	81-58412K	AGG90486BRAS1	Australian BL	Australian Grains Genebank
+V253SR	81-58413K	81-58413K	AGG90487BRAS1	Australian BL	Australian Grains Genebank
+V254SR	81N057-1003	81N057-1003	AGG90488BRAS2	Australian BL	Australian Grains Genebank
+V255SR	81N057-5010	81N057-5010	AGG90489BRAS1	Australian BL	Australian Grains Genebank
+V256SR	81N058-5	81N058-5	AGG90490BRAS1	Australian BL	Australian Grains Genebank
+V257SR	81N060-4	81N060-4	AGG90491BRAS1	Australian BL	Australian Grains Genebank
+V258SR	81N061	81N061	AGG90492BRAS1	Australian BL	Australian Grains Genebank
+V259SR	81N064-5	81N064-5	AGG90493BRAS1	Australian BL	Australian Grains Genebank
+V260SR	81N107-3007	81N107-3007	AGG90496BRAS2	Australian BL	Australian Grains Genebank
+V261SR	81N168-2	81N168-2	AGG90497BRAS1	Australian BL	Australian Grains Genebank
+V262SR	81N269-7	81N269-7	AGG90498BRAS1	Australian BL	Australian Grains Genebank
+V263SR	81N273-3	81N273-3	AGG90499BRAS1	Australian BL	Australian Grains Genebank
+V264SR	9/582N105-74-4-1390	9/582N105-74-4-1390	AGG90500BRAS1	Australian BL	Australian Grains Genebank
+V387SR	IB1524	IB 1524	ATC 92077	Australian BL	Australian Temperate Fieldcrops
+V388SR	IB 1337	IB 1337	AGG90180BRAS1	Australian BL	Australian Grains Genebank
+V389SR	IB 1364	IB 1364	AGG90183BRAS1	Australian BL	Australian Grains Genebank
+V390SR	CSR18	CSR18	AGG92972BRAS2	Australian BL	Australian Grains Genebank
+V397SR	06-p71-2	06-p71-2	AGG95614BRAS2	Australian BL	Australian Grains Genebank
+V28SR	Wesway	Wesway	BnASSYST-285	Australian S	ASSYST
+V34SR	Clipper	Clipper	BnASSYST-292	Australian S	ASSYST
+V36SR	Monty	Monty	BnASSYST-301	Australian S	ASSYST
+V39SR	Tribune	Tribune	BnASSYST-307	Australian S	ASSYST
+V40SR	Trigold	Trigold	BnASSYST-308	Australian S	ASSYST
+V41SR	Rivette	RivetteA	BnASSYST-309	Australian S	ASSYST
+V83SR	Rsio	Rsio	BnASSYST-372	Australian S	ASSYST
+V94SR	Tornado TT	TornadoTT	AGG95558BRAS2	Australian S	Australian Grains Genebank
+V95SR	Skipton	Skipton	AGG95585BRAS1	Australian S	Australian Grains Genebank
+V96SR	Rottnest TTC	RottnestTTC	AGG95710BRAS1	Australian S	Australian Grains Genebank
+V97SR	Tawriffic TT	TawrifficTT	AGG95719BRAS1	Australian S	Australian Grains Genebank
+V98SR	ATR-Summit	Summit	AGG95583BRAS1	Australian S	Australian Grains Genebank
+V103SR	Tarcoola	Tarcoola	AGG95717BRAS1	Australian S	Australian Grains Genebank
+V104SR	ATR-Grace	Grace	AGG98156BRAS1	Australian S	Australian Grains Genebank
+V105SR	ATR-Hyden	Hyden	AGG98157BRAS1	Australian S	Australian Grains Genebank
+V106SR	ATR-Spectrum	Spectrum	AGG98158BRAS1	Australian S	Australian Grains Genebank
+V107SR	Bugle	Bugle	AGG95116BRAS3	Australian S	Australian Grains Genebank
+V108SR	Georgie	Georgie	AGG95117BRAS1	Australian S	Australian Grains Genebank
+V109SR	Rivette	RivetteB	AGG95180BRAS3	Australian S	Australian Grains Genebank
+V110SR	Surpass 600	Surpass600	AGG95554BRAS2	Australian S	Australian Grains Genebank
+V111SR	Ag-comet or comet	Comet	AGG95579BRAS1	Australian S	Australian Grains Genebank
+V112SR	Ag-Drover	Drover	AGG95580BRAS1	Australian S	Australian Grains Genebank
+V113SR	Ag-Muster	Muster	AGG95581BRAS1	Australian S	Australian Grains Genebank
+V139SR	SCOOP	Scoop	AGG91199BRAS2	Australian S	Australian Grains Genebank
+V140SR	CLANCY	Clancy	AGG91206BRAS2	Australian S	Australian Grains Genebank
+V141SR	DRUM	Drum	AGG91207BRAS3	Australian S	Australian Grains Genebank
+V142SR	TI1 PINNACLE	Pinnacle	AGG91208BRAS2	Australian S	Australian Grains Genebank
+V143SR	CHARLTON	Charlton	AGG91209BRAS2	Australian S	Australian Grains Genebank
+V144SR	KAROO	Karoo	AGG91210BRAS2	Australian S	Australian Grains Genebank
+V151SR	MARINO	Marino	AGG90612BRAS2	Australian S	Australian Grains Genebank
+V163SR	NARENDRA	Narendra	AGG94482BRAS2	Australian S	Australian Grains Genebank
+V165SR	SIREN	Siren	AGG94714BRAS3	Australian S	Australian Grains Genebank
+V166SR	DERBY	Derby	AGG95113BRAS2	Australian S	Australian Grains Genebank
+V167SR	Purler	Purler	AGG95114BRAS1	Australian S	Australian Grains Genebank
+V168SR	AG Emblem	Emblem	AGG95115BRAS1	Australian S	Australian Grains Genebank
+V176SR	CBWA-Trilogy & Trilogy	Trilogy	AGG98162BRAS1	Australian S	Australian Grains Genebank
+V177SR	Eyre	Eyre	AGG98163BRAS1	Australian S	Australian Grains Genebank
+V178SR	Sapphire	Sapphire	AGG98164BRAS1	Australian S	Australian Grains Genebank
+V179SR	TI 10	TI 10	AGG98165BRAS1	Australian S	Australian Grains Genebank
+V180SR	TM8	TM8	AGG98166BRAS1	Australian S	Australian Grains Genebank
+V181SR	Beacon	Beacon	AGG98168BRAS1	Australian S	Australian Grains Genebank
+V287SR	Wesbell	Wesbell	BnASSYST-390	Australian S	ASSYST
+V288SR	Wesbrook	Wesbrook	BnASSYST-391	Australian S	ASSYST
+V289SR	Wesreo	Wesreo	BnASSYST-392	Australian S	ASSYST
+V290SR	Wesroona	Wesroona	BnASSYST-393	Australian S	ASSYST
+V386SR	ATR-Beacon	Beacon	AGG98154BRAS1	Australian S	Australian Grains Genebank
+V394SR	AV Garnet	AV Garnet	AGG95718BRAS1	Australian S	Australian Grains Genebank
+V395SR	Warrior CL	WarriorCL	AGG95709BRAS1	Australian S	Australian Grains Genebank
+V396SR	Bravo TT	BravoTT	AGG95586BRAS1	Australian S	Australian Grains Genebank
+V398SR	Thunder TT	ThunderTT	NA	Australian S	Unofficial university collection
+V399SR	Thumper	Thumper	NA	Australian S	Unofficial university collection
+Barossa_verkko	BAROSSA	Barossa	AGG93958BRAS2	Australian S	Australian Grains Genebank
+Castle_flye	AG-Castle	Castle	AGG98148BRAS1	Australian S	Australian Grains Genebank
+Dunkeld_verkko	DUNKELD	Dunkeld	AGG94713BRAS2	Australian S	Australian Grains Genebank
+Eureka_verkko	EUREKA	Eureka	AGG90524BRAS1	Australian S	Australian Grains Genebank
+Insignia_verkko	Insignia	Insignia	AGG95182BRAS1	Australian S	Australian Grains Genebank
+Maluka_flye	MALUKA	Maluka	AGG90519BRAS1	Australian S	Australian Grains Genebank
+Marnoo_flye	Marnoo	Marnoo	BnASSYST-278	Australian S	ASSYST
+Mystic_verkko	Mystic	Mystic	AGG91212BRAS2	Australian S	Australian Grains Genebank
+Rainbow_flye	RAINBOW	Rainbow	AGG94712BRAS2	Australian S	Australian Grains Genebank
+Range_verkko	RANGE	Range	AGG91198BRAS2	Australian S	Australian Grains Genebank
+Shiralee_flye	SHIRALEE	Shiralee	AGG90520BRAS2	Australian S	Australian Grains Genebank
+Stubby_verkko	ATR-Stubby	Stubby	AGG98159BRAS1	Australian S	Australian Grains Genebank
+Trooper_verkko	Trooper	Trooper	AGG98167BRAS1	Australian S	Australian Grains Genebank
+Yickadee_verkko	YICKADEE	Yickadee	AGG93957BRAS2	Australian S	Australian Grains Genebank
+V9SR	STELLAR DH	Stellar	BnASSYST-239	Canadian S	ASSYST
+V14SR	TARGET	Target	BnASSYST-254	Canadian S	ASSYST
+V26SR	Topas	Topas	BnASSYST-283	Canadian S	ASSYST
+V27SR	Tribute	Tribute	BnASSYST-284	Canadian S	ASSYST
+V30SR	Tower	Tower	BnASSYST-288	Canadian S	ASSYST
+V31SR	Regina II	Regina II	BnASSYST-289	Canadian S	ASSYST
+V42SR	Q2	Q2	BnASSYST-311	Canadian S	ASSYST
+V43SR	Altex	Altex	BnASSYST-313	Canadian S	ASSYST
+V44SR	Andor	Andor	BnASSYST-314	Canadian S	ASSYST
+V70SR	Midas	Midas	BnASSYST-353	Canadian S	ASSYST
+V82SR	Regent	Regent	BnASSYST-370	Canadian S	ASSYST
+V87SR	Triton	Triton	BnASSYST-383	Canadian S	ASSYST
+V269SR	Oro	Oro	BnASSYST-287	Canadian S	ASSYST
+V281SR	Reston	Reston	BnASSYST-371	Canadian S	ASSYST
+Westar_flye	Westar	Westar	BnASSYST-240	Canadian S	ASSYST
+Zephyr_flye	Zephyr	Zephyr	BnASSYST-400	Canadian S	ASSYST
+shengli3_ref	NA	Shengli3	NA	Chinese S	Other
+V1SR	SWU Chinese 1	SWU Chinese 1	BnASSYST-229	Chinese SW	ASSYST
+V2SR	SWU Chinese 2	SWU Chinese 2	BnASSYST-230	Chinese SW	ASSYST
+V3SR	SWU Chinese 3	SWU Chinese 3	BnASSYST-231	Chinese SW	ASSYST
+V4SR	SWU Chinese 5	SWU Chinese 5	BnASSYST-232	Chinese SW	ASSYST
+V5SR	SWU Chinese 6	SWU Chinese 6	BnASSYST-233	Chinese SW	ASSYST
+V6SR	SWU Chinese 8	SWU Chinese 8	BnASSYST-235	Chinese SW	ASSYST
+V7SR	SWU Chinese 9	SWU Chinese 9	BnASSYST-236	Chinese SW	ASSYST
+V8SR	Zhouyou	Zhouyou	BnASSYST-237	Chinese SW	ASSYST
+V99SR	Zhongyou 821	Zhongyou 821	AGG95595BRAS2	Chinese SW	Australian Grains Genebank
+ganganF73_ref	NA	GanganF73	NA	Chinese SW	Other
+zheyou73_ref	NA	Zheyou73	NA	Chinese SW	Other
+zs11_ref	NA	ZS11	NA	Chinese SW	Other
+V345SR	SHANG-YOU	Shang-you	BnASSYST-111	Chinese W	ASSYST
+Bronowski_flye	Bronowski	Bronowski	BnASSYST-273	European LR	ASSYST
+V10SR	CRESOR	Cresor	BnASSYST-245	European S	ASSYST
+V11SR	KARAT	Karat	BnASSYST-251	European S	ASSYST
+V12SR	MARINKA	Marinka	BnASSYST-252	European S	ASSYST
+V13SR	NIKLAS	Niklas	BnASSYST-253	European S	ASSYST
+V16SR	DUX	Dux	BnASSYST-262	European S	ASSYST
+V17SR	ERGLU	Erglu	BnASSYST-263	European S	ASSYST
+V18SR	HELIOS	Helios	BnASSYST-264	European S	ASSYST
+V19SR	KROKO	Kroko	BnASSYST-265	European S	ASSYST
+V20SR	MAZOWIECKI	Mazowiecki	BnASSYST-268	European S	ASSYST
+V21SR	Duplo	Duplo	BnASSYST-275	European S	ASSYST
+V22SR	Janetzkis Sommerraps	Janetzkis Sommerraps	BnASSYST-276	European S	ASSYST
+V23SR	Line	Line	BnASSYST-277	European S	ASSYST
+V29SR	Fido	Fido	BnASSYST-286	European S	ASSYST
+V33SR	Campino	Campino	BnASSYST-291	European S	ASSYST
+V35SR	Larissa	Larissa	BnASSYST-299	European S	ASSYST
+V37SR	Mozart	Mozart	BnASSYST-302	European S	ASSYST
+V45SR	Aurora	Aurora	BnASSYST-316	European S	ASSYST
+V46SR	Callypso	Callypso	BnASSYST-318	European S	ASSYST
+V47SR	Czyzowska	Czyzowska	BnASSYST-321	European S	ASSYST
+V48SR	Erake	Erake	BnASSYST-325	European S	ASSYST
+V50SR	Galant	Galant	BnASSYST-328	European S	ASSYST
+V51SR	Gisora	Gisora	BnASSYST-330	European S	ASSYST
+V54SR	Gulliver	Gulliver	BnASSYST-334	European S	ASSYST
+V55SR	Hankkija's Lauri	Hankkija's Lauri	BnASSYST-335	European S	ASSYST
+V57SR	Kajsa	Kajsa	BnASSYST-338	European S	ASSYST
+V58SR	Korall	Korall	BnASSYST-339	European S	ASSYST
+V59SR	Korinth	Korinth	BnASSYST-340	European S	ASSYST
+V60SR	Kosa	Kosa	BnASSYST-341	European S	ASSYST
+V61SR	Kruglik	Kruglik	BnASSYST-342	European S	ASSYST
+V62SR	Lirafox	Lirafox	BnASSYST-344	European S	ASSYST
+V63SR	Lirasol	Lirasol	BnASSYST-345	European S	ASSYST
+V64SR	Liraspa	Liraspa	BnASSYST-346	European S	ASSYST
+V65SR	Lisandra	Lisandra	BnASSYST-348	European S	ASSYST
+V66SR	Loras	Loras	BnASSYST-349	European S	ASSYST
+V67SR	Mali	Mali	BnASSYST-350	European S	ASSYST
+V68SR	Maris Haplona	Maris Haplona	BnASSYST-351	European S	ASSYST
+V69SR	Masora	Masora	BnASSYST-352	European S	ASSYST
+V71SR	Mlochowski	Mlochowski	BnASSYST-355	European S	ASSYST
+V73SR	Nosovskij 9	Nosovskij 9	BnASSYST-358	European S	ASSYST
+V74SR	Odin	Odin	BnASSYST-359	European S	ASSYST
+V75SR	Olivia	Olivia	BnASSYST-360	European S	ASSYST
+V76SR	Omega	Omega	BnASSYST-361	European S	ASSYST
+V77SR	Optima	Optima	BnASSYST-362	European S	ASSYST
+V78SR	Orpal	Orpal	BnASSYST-363	European S	ASSYST
+V79SR	Orriba	Orriba	BnASSYST-364	European S	ASSYST
+V81SR	Pura	Pura	BnASSYST-369	European S	ASSYST
+V84SR	Sabine	Sabine	BnASSYST-374	European S	ASSYST
+V85SR	Sv 716	Sv 716	BnASSYST-379	European S	ASSYST
+V86SR	Sv 75716	Sv 75716	BnASSYST-380	European S	ASSYST
+V88SR	Valecovska	Valecovska	BnASSYST-385	European S	ASSYST
+V89SR	Willi	Willi	BnASSYST-394	European S	ASSYST
+V90SR	Ww 1286	Ww 1286	BnASSYST-395	European S	ASSYST
+V91SR	Ww1289	Ww 1289	BnASSYST-397	European S	ASSYST
+V92SR	Zachodni	Zachodni	BnASSYST-398	European S	ASSYST
+V265SR	Industry	Industry	BnASSYST-250	European S	ASSYST
+V266SR	Linetta	Linetta	BnASSYST-267	European S	ASSYST
+V267SR	Alku	Alku	BnASSYST-272	European S	ASSYST
+V268SR	Ceska Krajova	Ceska Krajova	BnASSYST-274	European S	ASSYST
+V270SR	Magma	Magma	BnASSYST-300	European S	ASSYST
+V271SR	Adamo	Adamo	BnASSYST-312	European S	ASSYST
+V272SR	Astor	Astor	BnASSYST-315	European S	ASSYST
+V273SR	Bingo	Bingo	BnASSYST-317	European S	ASSYST
+V274SR	Conny	Conny	BnASSYST-320	European S	ASSYST
+V277SR	Futura	Futura	BnASSYST-327	European S	ASSYST
+V278SR	Lirawell	Lirawell	BnASSYST-347	European S	ASSYST
+V279SR	Pera	Pera	BnASSYST-365	European S	ASSYST
+V280SR	Puma	Puma	BnASSYST-368	European S	ASSYST
+V282SR	Rucabo	Rucabo	BnASSYST-373	European S	ASSYST
+V285SR	Uranus	Uranus	BnASSYST-384	European S	ASSYST
+V286SR	Vega	Vega	BnASSYST-388	European S	ASSYST
+Drakkar_flye	Drakkar	Drakkar	BnASSYST-238	European S	ASSYST
+V127SR	SV 02223	SV 02223	AGG90677BRAS1	European U	Australian Grains Genebank
+V128SR	SV 02234	SV 02234	AGG90680BRAS1	European U	Australian Grains Genebank
+V129SR	SV 02235	SV 02235	AGG90681BRAS1	European U	Australian Grains Genebank
+V130SR	SV 02251	SV 02251	AGG90682BRAS1	European U	Australian Grains Genebank
+V131SR	HERCULES	Hercules	AGG90686BRAS2	European U	Australian Grains Genebank
+V138SR	OMI	Omi	AGG90643BRAS2	European U	Australian Grains Genebank
+V283SR	SV 705152	SV 705152	BnASSYST-377	European U	ASSYST
+V25SR	Svalöf's Gulle	Svalof's Gulle	BnASSYST-282	European W	ASSYST
+V32SR	Ability	Ability	BnASSYST-290	European W	ASSYST
+V49SR	Furax	Furax	BnASSYST-326	European W	ASSYST
+V156SR	MAJOR	Major	AGG90608BRAS3	European W	Australian Grains Genebank
+V291SR	Adder	Adder	BnASSYST-006	European W	ASSYST
+V292SR	Milena	Milena	BnASSYST-007	European W	ASSYST
+V293SR	Agalon	Agalon	BnASSYST-009	European W	ASSYST
+V294SR	K615	K615	BnASSYST-010	European W	ASSYST
+V295SR	Lord	Lord	BnASSYST-012	European W	ASSYST
+V296SR	KW3077	KW3077	BnASSYST-013	European W	ASSYST
+V297SR	Rapid	Rapid	BnASSYST-015	European W	ASSYST
+V298SR	Boston	Boston	BnASSYST-016	European W	ASSYST
+V299SR	Montego	Montego	BnASSYST-018	European W	ASSYST
+V300SR	Savannah	Savannah	BnASSYST-021	European W	ASSYST
+V301SR	Atlantic	Atlantic	BnASSYST-025	European W	ASSYST
+V302SR	Cooper	Cooper	BnASSYST-026	European W	ASSYST
+V303SR	Capitol	Capitol	BnASSYST-028	European W	ASSYST
+V304SR	Vivol	Vivol	BnASSYST-030	European W	ASSYST
+V305SR	Lirajet	Lirajet	BnASSYST-032	European W	ASSYST
+V306SR	Lisabeth	Lisabeth	BnASSYST-033	European W	ASSYST
+V307SR	Lipton	Lipton	BnASSYST-035	European W	ASSYST
+V308SR	Contact	Contact	BnASSYST-037	European W	ASSYST
+V309SR	Lion	Lion	BnASSYST-038	European W	ASSYST
+V310SR	Apex	Apex	BnASSYST-040	European W	ASSYST
+V312SR	Magnum	Magnum	BnASSYST-042	European W	ASSYST
+V313SR	Laser	Laser	BnASSYST-044	European W	ASSYST
+V314SR	Fortis	Fortis	BnASSYST-045	European W	ASSYST
+V315SR	Smart	Smart	BnASSYST-046	European W	ASSYST
+V317SR	NK Bravour	NK Bravour	BnASSYST-048	European W	ASSYST
+V320SR	Musette	Musette	BnASSYST-056	European W	ASSYST
+V321SR	Falstaff	Falstaff	BnASSYST-058	European W	ASSYST
+V323SR	Viking	Viking	BnASSYST-060	European W	ASSYST
+V324SR	Aurum	Aurum	BnASSYST-062	European W	ASSYST
+V325SR	Gefion	Gefion	BnASSYST-066	European W	ASSYST
+V327SR	SLM 0512	SLM 0512	BnASSYST-070	European W	ASSYST
+V328SR	Beluga	Beluga	BnASSYST-072	European W	ASSYST
+V329SR	Ascona	Ascona	BnASSYST-074	European W	ASSYST
+V330SR	Caramba	Caramba	BnASSYST-076	European W	ASSYST
+V331SR	Duell	Duell	BnASSYST-077	European W	ASSYST
+V333SR	Pollen	Pollen	BnASSYST-081	European W	ASSYST
+V334SR	Wotan	Wotan	BnASSYST-083	European W	ASSYST
+V335SR	NK Nemax	NK Nemax	BnASSYST-084	European W	ASSYST
+V336SR	Lilian	Lilian	BnASSYST-086	European W	ASSYST
+V338SR	CANBERRA x COURAGE DH LINE	CANBERRA x COURAGE DH LINE	BnASSYST-093	European W	ASSYST
+V339SR	HANSEN x GASPARD DH LINE	HANSEN x GASPARD DH LINE	BnASSYST-096	European W	ASSYST
+V340SR	MADRIGAL x RECITAL DH LINE	MADRIGAL x RECITAL DH LINE	BnASSYST-097	European W	ASSYST
+V341SR	PRIMOR	Primor	BnASSYST-103	European W	ASSYST
+V342SR	JANETZKIS SCHLESISCHER	Janetzkis Schlesischer	BnASSYST-107	European W	ASSYST
+V343SR	LEMBKES MALCHOWER (LENORA)	Lembkes Malchower (Lenora)	BnASSYST-108	European W	ASSYST
+V344SR	OLIMPIADE	Olimpiade	BnASSYST-110	European W	ASSYST
+V346SR	Erox	Erox	BnASSYST-116	European W	ASSYST
+V347SR	Maplus	Maplus	BnASSYST-117	European W	ASSYST
+V348SR	Askari	Askari	AGG95389BRAS2	European W	Australian Grains Genebank
+V349SR	Lirabon	Lirabon	BnASSYST-119	European W	ASSYST
+V350SR	JetNeuf	JetNeuf	BnASSYST-121	European W	ASSYST
+V351SR	Falcon	Falcon	BnASSYST-123	European W	ASSYST
+V353SR	Leopard	Leopard	BnASSYST-128	European W	ASSYST
+V357SR	Brink	Brink	BnASSYST-135	European W	ASSYST
+V358SR	Ceres	Ceres	BnASSYST-136	European W	ASSYST
+V359SR	Dippes	Dippes	BnASSYST-139	European W	ASSYST
+V360SR	Doral	Doral	BnASSYST-140	European W	ASSYST
+V361SR	Edita	Edita	BnASSYST-141	European W	ASSYST
+V362SR	Gross-Luesewitzer	Gross-Luesewitzer	BnASSYST-143	European W	ASSYST
+V363SR	Gülzower Ölquell	Gulzower Olquell	BnASSYST-144	European W	ASSYST
+V365SR	Janpol	Janpol	BnASSYST-146	European W	ASSYST
+V366SR	Jupiter	Jupiter	BnASSYST-148	European W	ASSYST
+V367SR	Librador	Librador	BnASSYST-151	European W	ASSYST
+V368SR	Libritta	Libritta	BnASSYST-152	European W	ASSYST
+V369SR	Liglory	Liglory	BnASSYST-153	European W	ASSYST
+V370SR	Liporta	Liporta	BnASSYST-154	European W	ASSYST
+V371SR	Lirakotta	Lirakotta	BnASSYST-156	European W	ASSYST
+V372SR	Madora	Madora	BnASSYST-157	European W	ASSYST
+V373SR	Markus	Markus	BnASSYST-159	European W	ASSYST
+V374SR	Matador	Matador	BnASSYST-160	European W	ASSYST
+V375SR	Mestnij	Mestnij	BnASSYST-161	European W	ASSYST
+V376SR	Moldavia	Moldavia	BnASSYST-162	European W	ASSYST
+V377SR	Ramses	Ramses	BnASSYST-168	European W	ASSYST
+V378SR	Skrzeszowicki	Skrzeszowicki	BnASSYST-170	European W	ASSYST
+V379SR	Skziverskij	Skziverskij	BnASSYST-171	European W	ASSYST
+V380SR	Slovenska Krajova	Slovenska Krajova	BnASSYST-172	European W	ASSYST
+V381SR	Sobotkowski	Sobotkowski	BnASSYST-173	European W	ASSYST
+V382SR	Start	Start	BnASSYST-175	European W	ASSYST
+V383SR	Trebicska	Trebicska	BnASSYST-176	European W	ASSYST
+V384SR	Vinnickij 15/59	Vinnickij 15/59	BnASSYST-178	European W	ASSYST
+V385SR	Wolynski	Wolynski	BnASSYST-179	European W	ASSYST
+V391SR	Bristol	Bristol	AGG96047BRAS1	European W	Australian Grains Genebank
+V392SR	Norde	Norde	NGB5093.1	European W	NordGen
+V393SR	Quinta	Quinta	NGB8679.1	European W	NordGen
+Darmorbzh_ref	NA	Darmor-bzh	NA	European W	Other
+tapidor3_ref	NA	Tapidor-3	NA	European W	Other
+V100SR	TERI(00)R9903	TERI(00)R9903	AGG95637BRAS2	Indian U	Australian Grains Genebank
+V52SR	Gogatsuna	Gogatsuna	BnASSYST-331	Japanese S	ASSYST
+V72SR	Nakate Chousen	Nakate Chousen	BnASSYST-357	Japanese S	ASSYST
+V93SR	Zairai Chousenshu	Zairai Chousenshu	BnASSYST-399	Japanese S	ASSYST
+V275SR	Daichousen (mizuyasu)	Daichousen (mizuyasu)	BnASSYST-323	Japanese S	ASSYST
+V276SR	Daichousen (nakano)	Daichousen (nakano)	BnASSYST-324	Japanese S	ASSYST
+Chikuzen_verkko	CHIKUZEN	Chikuzen	AGG90539BRAS2	Japanese S	Australian Grains Genebank
+Chisaya_verkko	CHISAYA	Chisaya	AGG92059BRAS3	Japanese S	Australian Grains Genebank
+Haya_verkko	HAYA	Haya	AGG90581BRAS1	Japanese S	Australian Grains Genebank
+Mutu_flye	MUTU	Mutu	AGG92067BRAS2	Japanese S	Australian Grains Genebank
+V115SR	NORIN 40	Norin 40	AGG92128BRAS1	Japanese U	Australian Grains Genebank
+V116SR	NORIN 41	Norin 41	AGG92129BRAS1	Japanese U	Australian Grains Genebank
+V122SR	NORIN 8	Norin 8	AGG92097BRAS1	Japanese U	Australian Grains Genebank
+V123SR	NORIN 21	Norin 21	AGG92110BRAS1	Japanese U	Australian Grains Genebank
+V124SR	NORIN 25	Norin 25	AGG92113BRAS1	Japanese U	Australian Grains Genebank
+V125SR	NORIN 27	Norin 27	AGG92115BRAS1	Japanese U	Australian Grains Genebank
+V126SR	NORIN 28	Norin 28	AGG90637BRAS2	Japanese U	Australian Grains Genebank
+V149SR	KONGO	Kongo	AGG90597BRAS2	Japanese U	Australian Grains Genebank
+V152SR	TOKIWA	Tokiwa	AGG90708BRAS2	Japanese U	Australian Grains Genebank
+V154SR	NORIN 2	Norin 2	AGG92091BRAS1	Japanese U	Australian Grains Genebank
+V155SR	NORIN 4	Norin 4	AGG92093BRAS2	Japanese U	Australian Grains Genebank
+V175SR	GENKAI	Genkai	AGG90572BRAS2	Japanese U	Australian Grains Genebank
+V364SR	Hokkai 3-Go	Hokkai 3-Go	BnASSYST-145	Japanese W	ASSYST
+V38SR	Pauline	Pauline	BnASSYST-305	Unknown S	ASSYST
+V56SR	Hiyauchina	Hiyauchina	BnASSYST-336	Unknown S	ASSYST
+V80SR	Pobeda	Pobeda	BnASSYST-367	Unknown S	ASSYST
+V311SR	Recital	Recital	BnASSYST-041	Unknown W	ASSYST
+V316SR	Roxet	Roxet	BnASSYST-047	Unknown W	ASSYST
+V318SR	Aviso	Aviso	BnASSYST-050	Unknown W	ASSYST
+V319SR	Tenor	Tenor	BnASSYST-054	Unknown W	ASSYST
+V322SR	SW Sinatra	SW Sinatra	BnASSYST-059	Unknown W	ASSYST
+V326SR	Zephir	Zephir	BnASSYST-068	Unknown W	ASSYST
+V332SR	Jessica	Jessica	BnASSYST-079	Unknown W	ASSYST
+V337SR	AMBER x COMMANCHE DH LINE	AMBER x COMMANCHE DH LINE	BnASSYST-089	Unknown W	ASSYST
+V352SR	Zenith	Zenith	BnASSYST-126	Unknown W	ASSYST
+V354SR	RESYN-H048	Resyn-H048	BnASSYST-129	Unknown W	ASSYST
+V355SR	Resyn-Go S4	Resyn-Go S4	BnASSYST-130	Unknown W	ASSYST
+V356SR	Resyn-Go H226	Resyn-Go H226	BnASSYST-131	Unknown W	ASSYST
