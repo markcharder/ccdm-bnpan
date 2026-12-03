@@ -1,0 +1,330 @@
+LineName	Parent
+46C01	K/G
+46C01	Oscar
+79N013-3	N/T
+79N013-3	T/Bj/Cp//T/C/Bt
+Abukuma	H.25
+Abukuma	Ki.28
+Aburamasari	Fujishu
+Aburamasari	Yokkaichikurodane
+Altex	TTL*3/TTB
+Alto	Altex
+Alto	Andor
+Andor	TTL*3/TTB
+Aomori 1	Hamburg
+Asahi	Isobezairai
+Asahi	Norin 16
+Azuma	Chosenshu
+Barossa	Ch//Z/B
+Barossa	H//Z/B
+Beacon	Eureka
+Beacon	Maluka
+Bj/Cp	BJ168
+Bj/Cp	Cresus-o-Precose
+Bt/C	BJMT
+Bt/C	Cresor
+Castle	Rainbow
+Castle	Range
+Ch//Z/B	Chisaya
+Ch//Z/B	Z/B
+Chikuzen	Abumasari
+Chikuzen	Chisaya
+Chisaya	H.25
+Chisaya	Ki.28
+Ck*2//ZB	Chikuzen
+Ck*2//ZB	Marnoo
+Ck*2//ZB//Wesbrook	Ck*2//ZB
+Ck*2//ZB//Wesbrook	Wesbrook
+Ck//Z/B	Chikuzen
+Ck//Z/B	Z/B
+Clancy	Oscar
+Clancy	TT/79N013-3
+Crusher//PolimaR//3*Maluka	Crusher
+Crusher//PolimaR//3*Maluka	PolimaR//3*Maluka
+Dairyu	Abumasari
+Dairyu	Murasaki
+Drum	Oscar
+Drum	TT/79N013-3
+Dunkeld	Ck*2//ZB//Wesbrook
+Dunkeld	N/T//Bj/Cp
+Eureka	Ch//Z/B
+Eureka	H//Z/B
+Eyre	Mystic
+Eyre	Tl1
+Genkai	K.30
+Genkai	Norin 15
+Georgie	BLN938
+Georgie	Scoop
+Golden	Argentine
+Grace	Grouse
+Grace	Pinnacle
+Grouse	H/Z/B//Ch/Z/B
+Grouse	H/Z/B//Ch/Z/B//M/3Ck//Z/B//Wesbrook
+H.1	Wasechosen
+H.25	H.1
+H.25	H.3
+H.3	Azuma
+H.4	Wasechosen
+H//Z/B	Haya
+H//Z/B	Z/B
+H/Z/B//Ch/Z/B	Ch//Z/B
+H/Z/B//Ch/Z/B	H//Z/B
+H/Z/B//Ch/Z/B//M/3Ck//Z/B//Wesbrook	H/Z/B//Ch/Z/B
+H/Z/B//Ch/Z/B//M/3Ck//Z/B//Wesbrook	M/3Ck/Z/B//Wesbrook
+Hamburg 1	Hamburg
+Hanna	Bronowski
+Hanna	Oro/Gulle
+Haya	Michinoku
+He/B	Bronowski
+He/B	Hermes
+Homan	K.31
+Homan	Norin 14
+Hyden	Siren/Dunkeld//Dunkeld
+Insignia	Drakkar
+Insignia	Eureka
+Isekurodane	Chosenshu
+Isuzu	Ki.32
+Iwashiro	Norin 13
+Iwashiro	Norin 16
+K.2	Wasechosen
+K.30	Norin 2
+K.30	Norin 5
+K.31	K.9
+K.31	Norin 3
+K.8	Isekurodane
+K.9	Yokkaichikurodane
+K/G	Garrison
+K/G	Kristina
+Karoo	Taparoo
+Karoo	TT//H/Z/B
+Ki.16	Aburake shushi
+Ki.16	Yokkaichikurodane
+Ki.24	K.2
+Ki.24	Norin 1
+Ki.28	Norin 2
+Ki.28	Norin 5
+Ki.32	Norin 10
+Ki.32	Wasena
+Ko.1409	Inakasu
+Ko.1409	Ki.24
+Kogane	Ki.32
+Kogane	Norin 17
+Kongo	Tsukushi
+M/3Ck//Z/B	Ck//Z/B
+M/3Ck//Z/B	Mutu
+M/3Ck/Z/B//Wesbrook	M/3Ck//Z/B
+M/3Ck/Z/B//Wesbrook	Wesbrook
+M/3Ck/Z/B/Wesbrook//H/Z/B/Ch/Z/B	H/Z/B//Ch/Z/B
+M/3Ck/Z/B/Wesbrook//H/Z/B/Ch/Z/B	M/3Ck/Z/B//Wesbrook
+M/3Ck/Z/B/Wesbrook//N/T/Bj/Cp	M/3Ck/Z/B//Wesbrook
+M/3Ck/Z/B/Wesbrook//N/T/Bj/Cp	N/T//Bj/Cp
+Maluka	Ch//Z/B
+Maluka	H//Z/B
+Marnoo	Ck//Z/B
+Michinoku	Inakasu
+Michinoku	To.6
+Midas	low EA
+Midas	Target
+Miho	Aomori 1
+Miho	Washu 1
+Mikawa	Ki.32
+Mikawa	Tk.1
+Miyuki	Michinoku
+Miyuki	Washu 1
+Monty	M/3Ck/Z/B/Wesbrook//H/Z/B/Ch/Z/B
+Monty	M/3Ck/Z/B/Wesbrook//N/T/Bj/Cp
+Murasaki	Inakasu
+Murasaki	To.6
+Mystic	Dunkeld
+Mystic	Taparoo
+N/T	Norin 20
+N/T	Tower
+N/T//Bj/Cp	Bj/Cp
+N/T//Bj/Cp	Wesroona
+Nakatechosen	Chosenshu
+Narendra	ONAP
+Narendra	RU14
+Nindoo	Chikuzen
+Nindoo	Ck*2//ZB
+Norin 1	Yokkaichikurodane
+Norin 10	Miezairai
+Norin 10	Wasechosen
+Norin 11	Shiromizuzairai
+Norin 11	Wasechosen
+Norin 12	Ki.16
+Norin 13	Miezairai
+Norin 13	Wasechosen
+Norin 14	Fujishu
+Norin 14	Wasechosen
+Norin 15	Kashimazairai
+Norin 15	Wasechosen
+Norin 16	H.4
+Norin 16	Wasena
+Norin 17	K.30
+Norin 18	To.17
+Norin 2	Wasechosen
+Norin 3	K.2
+Norin 4	H.1
+Norin 5	Yokkaichikurodane
+Norin 6	Wasechosen
+Norin 7	Miezairai
+Norin 7	Wasechosen
+Norin 8	Wasechosen
+Norin 9	Nakatechosen
+Nugget	Argentine
+ONAP	Bj/Cp
+Oomi	Chisaya
+Oomi	Tk.8
+Oro	Liho
+Oro	Nugget
+Oro/Gulle	Gulle
+Oro/Gulle	Oro
+Oscar	Ch//Z/B
+Oscar	H//Z/B
+Outback	AGA95-1
+Outback	Monty
+Pinnacle	Eureka
+Pinnacle	TT//H/Z/B
+Pivot	TTL*3/TTB
+PolimaR//2*Maluka	Maluka
+PolimaR//2*Maluka	PolimaR/Maluka
+PolimaR//3*Maluka	Maluka
+PolimaR//3*Maluka	PolimaR//2*Maluka
+PolimaR/Maluka	Maluka
+PolimaR/Maluka	PolimaR
+Profit	Tar/B//Z///S68-2895////Midas
+Rainbow	Eureka
+Rainbow	Taparoo
+Range	W///H//Z/B
+RC7	Ch//Z/B
+RC7	M/3Ck//Z/B
+Regent	TTL*3/TTB
+Reston	TTL*3/TTB
+RU14	ChinaA
+RU14	Marnoo
+S/Z	Sv62.371
+S/Z	Zephyr
+S/Z//N	Norin 20
+S/Z//N	S/Z
+S/Z/N//3E	Erglu
+S/Z/N//3E	S/Z//N
+Scoop	M/3Ck/Z/B/Wesbrook//H/Z/B/Ch/Z/B
+Scoop	M/3Ck/Z/B/Wesbrook//N/T/Bj/Cp
+Shiralee	W///H//Z/B
+Siren	79N013-3
+Siren	Tower-TT
+Siren/Dunkeld	Dunkeld
+Siren/Dunkeld	Siren
+Siren/Dunkeld//Dunkeld	Dunkeld
+Siren/Dunkeld//Dunkeld	Siren/Dunkeld
+Stellar	Regent
+Suchiro	H.4
+Suchiro	Ki.16
+Surpass300TT	PACN161
+Surpass300TT	Siren
+Surpass400	Polo/AB896
+Surpass501TT	Polo/AB896
+Surpass501TT	Siren
+Surpass600	Crusher//PolimaR//3*Maluka
+Surpass600	Dunkeld
+Surpass600TT	Siren
+Surpass600TT	Surpass600
+T//Bj/Cp	Bj/Cp
+T//Bj/Cp	Tower
+T//Bt/C	Bt/C
+T//Bt/C	Tower
+T/Bj/Cp//T/C/Bt	T//Bj/Cp
+T/Bj/Cp//T/C/Bt	T//Bt/C
+Taisetsu	Hamburg 1
+Tan//Tan/Liho	Tan/Liho
+Tan//Tan/Liho	Tanka
+Tan/Liho	Liho
+Tan/Liho	Tanka
+Tanka	Golden
+Taparoo	Ch//Z/B
+Taparoo	Mutu
+Tar//Tar/Liho	Tar/Liho
+Tar//Tar/Liho	Target
+Tar/B	Bronowski
+Tar/B	Target
+Tar/B//Z	Tar/B
+Tar/B//Z	Zephyr
+Tar/B//Z///S68-2895	S68-2895
+Tar/B//Z///S68-2895	Tar/B//Z
+Tar/B//Z///S68-2895////Midas	Midas
+Tar/B//Z///S68-2895////Midas	Tar/B//Z///S68-2895
+Tar/Liho	Liho
+Tar/Liho	Target
+Target	Tanka
+Tatyoon	Chikuzen
+Tatyoon	Ck*2//ZB
+TI 10	RC7
+TI 10	TT//H/Z/B
+Tk.1	Norin 5
+Tk.1	To.17
+Tk.8	Norin 16
+Tk.8	Norin 17
+To.17	Miezairai
+To.17	Wasechosen
+To.6	Shiromizuzairai
+To.6	Wasechosen
+Tokiwa	Tk.8
+Topas	Gulle
+Topas	He/B
+TornadoTT	9102
+TornadoTT	Surpass600TT
+Tower	TTL*3/TTB
+Tower-TT	Tower
+Tribune	Karoo
+Tribune	Surpass400
+Trilogy	Karoo
+Trilogy	Surpass400
+Triton	Bird-rape TT
+Triton	Tower
+Triumph	Topas
+Triumph	Triton
+Trooper	Oscar
+Trooper	Westar
+Tsukushi	K.31
+TT//H/Z/B	H//Z/B
+TT//H/Z/B	Tower-TT
+TT/79N013-3	79N013-3
+TT/79N013-3	Tower-TT
+TTL*2	Tar//Tar/Liho
+TTL*2	Tur//Tur/Liho
+TTL*3	Tan//Tan/Liho
+TTL*3	TTL*2
+TTL*3/TTB	TTL*3
+TTL*3/TTB	Tur//Tur/B
+Tur//Tur/B	Tur/B
+Tur//Tur/B	Turret
+Tur//Tur/Liho	Tur/Liho
+Tur//Tur/Liho	Turret
+Tur/B	Bronowski
+Tur/B	Turret
+Tur/Liho	Liho
+Tur/Liho	Turret
+Turret	Target
+W///H//Z/B	H//Z/B
+W///H//Z/B	Wesbrook
+Wasechosen	Chosenshu
+Wesbarker	Wesbrook
+Wesbell	Major
+Wesbell	Oro
+Wesbrook	Bj/Cp
+Wesbrook	S/Z/N//3E
+Wesreo	Major
+Wesreo	Oro
+Wesroona	Norin 20
+Wesroona	Tower
+Westar	Tar/B//Z///S68-2895////Midas
+Westar	Tower
+Wesway	Oro
+Wesway	Ramses
+Yickadee	Ch//Z/B
+Yickadee	H//Z/B
+Yokkaichikurodane	Chosenshu
+Z/B	Bronowski
+Z/B	Zephyr
+Zephyr	Oro
+Zephyr	Target
