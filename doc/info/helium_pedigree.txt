@@ -1,3 +1,4 @@
+Supplementary Table 8. A global canola pedigree. 	
 LineName	Parent
 46C01	K/G
 46C01	Oscar
@@ -155,6 +156,7 @@ Norin 12	Ki.16
 Norin 13	Miezairai
 Norin 13	Wasechosen
 Norin 14	Fujishu
+Fujishu	Chosenshu
 Norin 14	Wasechosen
 Norin 15	Kashimazairai
 Norin 15	Wasechosen
