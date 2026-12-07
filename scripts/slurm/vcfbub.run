@@ -6,7 +6,7 @@
 
 WF_DIR="${WF_DIR:-"$MYSCRATCH"/workflows/ccdm-bnpan/}" # Should be here, normally. Set otherwise.
 SCRIPT_DIR="${SCRIPT_DIR:-"$WF_DIR"/scripts/slurm/}" # Check vcfbub.run is in there and settings are correct.
-VCFBUB_RUN="${SCRIPT_DIR:-"$SCRIPT_DIR"/vcfbub.slurm}" # Should be here.
+VCFBUB_SLURM="${SCRIPT_DIR:-"$SCRIPT_DIR"/vcfbub.slurm}" # Should be here.
 N_VCF="$(ls "$WF_DIR"/data/graphcall/out/vg_call/ | wc -l)"
 N_ARRAY="${N_ARRAY:-"$((N_VCF - 1))"}"
 
