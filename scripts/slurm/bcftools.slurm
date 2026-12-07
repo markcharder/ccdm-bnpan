@@ -8,7 +8,7 @@
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 
-module load singularity/4.1.0-nompi
+module load singularity/4.3.5-slurm
 unset SBATCH_EXPORT
 export SINGULARITY_CACHEDIR="$MYSCRATCH/.singularity"
 # Run this before to improve efficiency:
