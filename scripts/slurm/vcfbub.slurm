@@ -2,8 +2,8 @@
 
 #SBATCH --time=05:00:00
 #SBATCH --array=0-397
-#SBATCH --output=vcfbub.output
-#SBATCH --error=vcfbub.err
+#SBATCH --output=logs/vcfbub-%a.out
+#SBATCH --error=logs/vcfbub-%a.err
 #SBATCH --cpus-per-task=1
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
@@ -34,6 +34,8 @@ VCF="${VCFS[$SLURM_ARRAY_TASK_ID]}" # This gets the array index from slurm.
 VCF_PREFIX="${VCF%.*}" # Output prefix.
 VCF_REFORMAT="$OUT_PATH"/"${VCF_PREFIX}"-rf.vcf # One for reformatting.
 VCF_FILTERED="$OUT_PATH"/"${VCF_PREFIX}"-vb.vcf # One for vcfbub.
+
+mkdir -p "$OUT_PATH"
 
 sed "s/$REFSAMPLE//g" "$VCF_PATH"/"$VCF" > "$VCF_REFORMAT" # Reformat to remove panSN spec ref names/
 
