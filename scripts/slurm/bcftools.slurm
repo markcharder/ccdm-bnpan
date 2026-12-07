@@ -14,4 +14,6 @@ export SINGULARITY_CACHEDIR="$MYSCRATCH/.singularity"
 # Run this before to improve efficiency:
 # singularity pull "docker://stephenturner/bgzip:latest"
 
-bash bgzip.run
+WF_DIR="$MYSCRATCH"/workflows/ccdm-bnpan/
+
+bash "$WF_DIR"/scripts/slurm/bcftools.run
