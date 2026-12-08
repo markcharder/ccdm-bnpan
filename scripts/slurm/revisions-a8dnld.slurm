@@ -5,7 +5,7 @@
 #SBATCH --cpus-per-task=1
 #SBATCH --error=logs/a8dnld-%a.err
 #SBATCH --output=logs/a8dnld-%a.out
-#SBATCH --array=0-24%2
+#SBATCH --array=0-24%3
 
 WF_DIR=$MYSCRATCH/workflows/ccdm-bnpan/
 OUT_DIR="$WF_DIR"/data/longreads/
