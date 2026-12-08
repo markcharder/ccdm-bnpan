@@ -1,0 +1,89 @@
+LINE	SAMPLE	ROLE	SOURCE	READ_TYPE	READS	ASSYST	PANEL_ID	NOTES
+Alku	Alku_ont	carrier	sra	ont	SRR31264521	BnASSYST-272	V267SR	.
+Barossa	Barossa_hifi	carrier	local	hifi	Barossa_hifi.fastq.gz	.	Barossa_verkko	.
+Campino	Campino_ont	carrier	sra	ont	SRR31264516	BnASSYST-291	V33SR	.
+Castle	Castle_corrected	carrier	local	corrected	Castle_corrected.fasta.gz	.	Castle_flye	.
+Castle	Castle_duplex	carrier	local	duplex	Castle_duplex.fastq.gz	.	Castle_flye	.
+Castle	Castle_simplex	carrier	local	simplex	Castle_simplex.fastq.gz	.	Castle_flye	.
+Daichousen (mizuyasu)	Daichousen_mizuyasu_ont	carrier	sra	ont	SRR31264530	BnASSYST-323	V275SR	.
+Drakkar	Drakkar_corrected	carrier	local	corrected	Drakkar_corrected.fasta.gz	.	Drakkar_flye	.
+Drakkar	Drakkar_duplex	carrier	local	duplex	Drakkar_duplex.fastq.gz	.	Drakkar_flye	.
+Drakkar	Drakkar_simplex	carrier	local	simplex	Drakkar_simplex.fastq.gz	.	Drakkar_flye	.
+Drakkar	Drakkar_ont	carrier	sra	ont	SRR31264509	BnASSYST-238	Drakkar_flye	.
+Dunkeld	Dunkeld_corrected	carrier	local	corrected	Dunkeld_corrected.fasta.gz	.	Dunkeld_verkko	.
+Dunkeld	Dunkeld_duplex	carrier	local	duplex	Dunkeld_duplex.fastq.gz	.	Dunkeld_verkko	.
+Dunkeld	Dunkeld_simplex	carrier	local	simplex	Dunkeld_simplex.fastq.gz	.	Dunkeld_verkko	.
+Eureka	Eureka_hifi	carrier	local	hifi	Eureka_hifi.fastq.gz	.	Eureka_verkko	.
+Haya	Haya_hifi	carrier	local	hifi	Haya_hifi.fastq.gz	.	Haya_verkko	.
+Insignia	Insignia_hifi	carrier	local	hifi	Insignia_hifi.fastq.gz	.	Insignia_verkko	.
+Insignia	Insignia_corrected	carrier	local	corrected	Insignia_corrected.fasta.gz	.	Insignia_verkko	.
+Insignia	Insignia_duplex	carrier	local	duplex	Insignia_duplex.fastq.gz	.	Insignia_verkko	.
+Insignia	Insignia_simplex	carrier	local	simplex	Insignia_simplex.fastq.gz	.	Insignia_verkko	.
+Janetzkis Sommerraps	Janetzkis_Sommerraps_ont	carrier	sra	ont	SRR31264514	BnASSYST-276	V22SR	.
+Jupiter	Jupiter_ont	carrier	sra	ont	SRR31264547	BnASSYST-148	V366SR	.
+Lirajet	Lirajet_ont	carrier	sra	ont	SRR31264578	BnASSYST-032	V305SR	.
+Maluka	Maluka_corrected	carrier	local	corrected	Maluka_corrected.fasta.gz	.	Maluka_flye	.
+Maluka	Maluka_duplex	carrier	local	duplex	Maluka_duplex.fastq.gz	.	Maluka_flye	.
+Maluka	Maluka_simplex	carrier	local	simplex	Maluka_simplex.fastq.gz	.	Maluka_flye	.
+Marnoo	Marnoo_corrected	carrier	local	corrected	Marnoo_corrected.fasta.gz	.	Marnoo_flye	.
+Marnoo	Marnoo_duplex	carrier	local	duplex	Marnoo_duplex.fastq.gz	.	Marnoo_flye	.
+Marnoo	Marnoo_simplex	carrier	local	simplex	Marnoo_simplex.fastq.gz	.	Marnoo_flye	.
+Monty	Monty_ont	carrier	sra	ont	SRR31264499	BnASSYST-301	V36SR	.
+Mystic	Mystic_hifi	carrier	local	hifi	Mystic_hifi.fastq.gz	.	Mystic_verkko	.
+Mystic	Mystic_corrected	carrier	local	corrected	Mystic_corrected.fasta.gz	.	Mystic_verkko	.
+Mystic	Mystic_duplex	carrier	local	duplex	Mystic_duplex.fastq.gz	.	Mystic_verkko	.
+Mystic	Mystic_simplex	carrier	local	simplex	Mystic_simplex.fastq.gz	.	Mystic_verkko	.
+Nugget	Nugget_ont	carrier	sra	ont	SRR31264493	BnASSYST-279	V24SR	.
+Oro	Oro_ont	carrier	sra	ont	SRR31264507	BnASSYST-287	V269SR	.
+Range	Range_corrected	carrier	local	corrected	Range_corrected.fasta.gz	.	Range_verkko	.
+Range	Range_duplex	carrier	local	duplex	Range_duplex.fastq.gz	.	Range_verkko	.
+Range	Range_simplex	carrier	local	simplex	Range_simplex.fastq.gz	.	Range_verkko	.
+SWU Chinese 2	SWU_Chinese_2_ont	carrier	sra	ont	SRR31264491	BnASSYST-230	V2SR	.
+SWU Chinese 3	SWU_Chinese_3_ont	carrier	sra	ont	SRR31264497	BnASSYST-231	V3SR	.
+SWU Chinese 8	SWU_Chinese_8_ont	carrier	sra	ont	SRR31264495	BnASSYST-235	V6SR	.
+Stubby	Stubby_hifi	carrier	local	hifi	Stubby_hifi.fastq.gz	.	Stubby_verkko	.
+Stubby	Stubby_corrected	carrier	local	corrected	Stubby_corrected.fasta.gz	.	Stubby_verkko	.
+Stubby	Stubby_duplex	carrier	local	duplex	Stubby_duplex.fastq.gz	.	Stubby_verkko	.
+Stubby	Stubby_simplex	carrier	local	simplex	Stubby_simplex.fastq.gz	.	Stubby_verkko	.
+Tower	Tower_ont	carrier	sra	ont	SRR31264501	BnASSYST-288	V30SR	.
+Tribune	Tribune_ont	carrier	sra	ont	SRR31264505	BnASSYST-307	V39SR	.
+Trooper	Trooper_hifi	carrier	local	hifi	Trooper_hifi.fastq.gz	.	Trooper_verkko	.
+Trooper	Trooper_corrected	carrier	local	corrected	Trooper_corrected.fasta.gz	.	Trooper_verkko	.
+Trooper	Trooper_duplex	carrier	local	duplex	Trooper_duplex.fastq.gz	.	Trooper_verkko	.
+Trooper	Trooper_simplex	carrier	local	simplex	Trooper_simplex.fastq.gz	.	Trooper_verkko	.
+Westar	Westar_corrected	carrier	local	corrected	Westar_corrected.fasta.gz	.	Westar_flye	.
+Westar	Westar_duplex	carrier	local	duplex	Westar_duplex.fastq.gz	.	Westar_flye	.
+Westar	Westar_simplex	carrier	local	simplex	Westar_simplex.fastq.gz	.	Westar_flye	.
+Westar	Westar_ont	carrier	sra	ont	SRR31264508	BnASSYST-240	Westar_flye	.
+Yickadee	Yickadee_hifi	carrier	local	hifi	Yickadee_hifi.fastq.gz	.	Yickadee_verkko	.
+Yickadee	Yickadee_corrected	carrier	local	corrected	Yickadee_corrected.fasta.gz	.	Yickadee_verkko	.
+Yickadee	Yickadee_duplex	carrier	local	duplex	Yickadee_duplex.fastq.gz	.	Yickadee_verkko	.
+Yickadee	Yickadee_simplex	carrier	local	simplex	Yickadee_simplex.fastq.gz	.	Yickadee_verkko	.
+Zephyr	Zephyr_corrected	carrier	local	corrected	Zephyr_corrected.fasta.gz	.	Zephyr_flye	.
+Zephyr	Zephyr_duplex	carrier	local	duplex	Zephyr_duplex.fastq.gz	.	Zephyr_flye	.
+Zephyr	Zephyr_simplex	carrier	local	simplex	Zephyr_simplex.fastq.gz	.	Zephyr_flye	.
+Ceres	Ceres_ont	partial	sra	ont	SRR31264549	BnASSYST-136	V358SR	shares the right part of the block only (no match 9.3-10.05 Mb)
+Hiyauchina	Hiyauchina_ont	partial	sra	ont	SRR31264486	BnASSYST-336	V56SR	shares the right part of the block only (no match 9.3-10.05 Mb)
+SWU Chinese 6	SWU_Chinese_6_ont	partial	sra	ont	SRR31264490	BnASSYST-233	V5SR	shares the right part of the block only (no match 9.3-10.05 Mb)
+Tribute	Tribute_ont	partial	sra	ont	SRR31264520	BnASSYST-284	V27SR	Tower-family line; 13.4 Mb tract with Tanka but non-carrier by the block test
+Wotan	Wotan_ont	partial	sra	ont	SRR31264555	BnASSYST-083	V334SR	shares the right part of the block only (no match 9.3-10.05 Mb)
+Bronowski	Bronowski_corrected	control	local	corrected	Bronowski_corrected.fasta.gz	.	Bronowski_flye	.
+Bronowski	Bronowski_duplex	control	local	duplex	Bronowski_duplex.fastq.gz	.	Bronowski_flye	.
+Bronowski	Bronowski_simplex	control	local	simplex	Bronowski_simplex.fastq.gz	.	Bronowski_flye	.
+Chikuzen	Chikuzen_corrected	control	local	corrected	Chikuzen_corrected.fasta.gz	.	Chikuzen_verkko	.
+Chikuzen	Chikuzen_duplex	control	local	duplex	Chikuzen_duplex.fastq.gz	.	Chikuzen_verkko	.
+Chikuzen	Chikuzen_simplex	control	local	simplex	Chikuzen_simplex.fastq.gz	.	Chikuzen_verkko	.
+Chisaya	Chisaya_hifi	control	local	hifi	Chisaya_hifi.fastq.gz	.	Chisaya_verkko	.
+Mutu	Mutu_corrected	control	local	corrected	Mutu_corrected.fasta.gz	.	Mutu_flye	.
+Mutu	Mutu_duplex	control	local	duplex	Mutu_duplex.fastq.gz	.	Mutu_flye	.
+Mutu	Mutu_simplex	control	local	simplex	Mutu_simplex.fastq.gz	.	Mutu_flye	.
+Nakate Chousen	Nakate_Chousen_ont	control	sra	ont	SRR31264494	BnASSYST-357	V72SR	Japanese non-carrier
+Rainbow	Rainbow_corrected	control	local	corrected	Rainbow_corrected.fasta.gz	.	Rainbow_flye	.
+Rainbow	Rainbow_duplex	control	local	duplex	Rainbow_duplex.fastq.gz	.	Rainbow_flye	.
+Rainbow	Rainbow_simplex	control	local	simplex	Rainbow_simplex.fastq.gz	.	Rainbow_flye	.
+Shiralee	Shiralee_corrected	control	local	corrected	Shiralee_corrected.fasta.gz	.	Shiralee_flye	.
+Shiralee	Shiralee_duplex	control	local	duplex	Shiralee_duplex.fastq.gz	.	Shiralee_flye	.
+Shiralee	Shiralee_simplex	control	local	simplex	Shiralee_simplex.fastq.gz	.	Shiralee_flye	.
+Svalof's Gulle	Svalof_s_Gulle_ont	control	sra	ont	SRR31264523	BnASSYST-282	V25SR	.
+Topas	Topas_ont	control	sra	ont	SRR31264538	BnASSYST-283	V26SR	.
+Zairai Chousenshu	Zairai_Chousenshu_ont	control	sra	ont	SRR31264510	BnASSYST-399	V93SR	Japanese non-carrier
