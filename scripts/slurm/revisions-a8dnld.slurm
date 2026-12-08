@@ -13,4 +13,4 @@ mkdir -p $OUT_DIR
 a8_carriers=($(cat "$WF_DIR"/doc/info/a8-carriers-urls.txt))
 url_current="${a8_carriers[$SLURM_ARRAY_TASK_ID]}"
 outfile="$OUT_DIR"/"$(basename "$url_current")"
-lftp -e "pget -n 4 -c $url_current -o $outfile; quit"
+lftp -e "pget -n 4 -c ftp://$url_current -o $outfile; quit"
