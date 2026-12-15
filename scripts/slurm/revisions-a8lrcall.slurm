@@ -7,20 +7,27 @@
 #SBATCH --job-name=a8lrcall
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=48
+#SBATCH --array=0-69
+
+set -eo pipefail
 
 # Get inputs / outputs.
 WF_DIR="$MYSCRATCH"/workflows/ccdm-bnpan
 DATA_DIR="$WF_DIR"/data
 OUT_DIR="$WF_DIR"/results/revisions/a8haps
-
+SLURM_ARRAY_TASK_ID="${SLURM_ARRAY_TASK_ID:-0}"
 READS_DIR="$DATA_DIR"/longreads
 READS_INPUT=("$READS_DIR"/*q.gz)
 READS=${READS_INPUT[$SLURM_ARRAY_TASK_ID]} # The number of array tasks is set 0 to n accessions - 1.
 READS_FILE="$READS"
 READS_BASE="$(basename "${READS}")"
 READS_BASE="${READS_BASE%%.*}"
+LOGS_DIR="$WF_DIR"/logs
 
-mkdir -p "$OUT_DIR"
+# Exit of reads not found.
+[[ -s "$READS" ]] || { echo "No reads for task"; exit 1; }
+
+mkdir -p "$OUT_DIR" "$LOGS_DIR"
 
 SV_SAM="$OUT_DIR"/"$READS_BASE".sam
 SV_BAM="$OUT_DIR"/"$READS_BASE".bam
@@ -70,7 +77,6 @@ singularity \
             -t "$CPUS" \
             -a \
             -o "$SV_SAM" \
-            --cs --eqx \
             -ax "$preset" \
             "$REF_GENOME" \
             "$READS_FILE"
