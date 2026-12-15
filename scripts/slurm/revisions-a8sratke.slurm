@@ -21,6 +21,7 @@ DATA_DIR="$WF_DIR"/data/
 SRA_DIR="$DATA_DIR"/sra/
 OUT_DIR="$DATA_DIR"/longreads/
 REMOVE_SRA="${REMOVE_SRA:-False}"
+OVERWRITE="${OVERWRITE:-False}"
 CPUS="$SLURM_CPUS_PER_TASK"
 
 mapfile -t ACCESSIONS < "$WF_DIR"/doc/info/a8-carriers-accessions.txt
@@ -46,7 +47,7 @@ fi
 # The final file name matches the ENA downloads (SRR*_1.fastq.gz).
 final="$OUT_DIR"/"$accession"_1.fastq.gz
 
-if [[ -s "$final" ]]; then
+if [[ -s "$final" && "$OVERWRITE" == "False" ]]; then
     echo "$final exists, skipping"
     exit 0
 
