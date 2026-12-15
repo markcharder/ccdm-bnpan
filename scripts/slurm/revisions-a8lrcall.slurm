@@ -6,7 +6,7 @@
 #SBATCH --nodes=1
 #SBATCH --job-name=a8lrcall
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=48
+#SBATCH --cpus-per-task=24
 #SBATCH --array=0-69
 
 set -eo pipefail
