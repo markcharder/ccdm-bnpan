@@ -11,16 +11,26 @@
 #                             a later comparison can tell "same as reference"
 #                             from "not covered"
 #
-# One-time setup on the HPC (check the model names with the ls below):
+# Chemistry and models (set per sample from its name):
+#   *_hifi            PacBio HiFi            hifi_revio (use hifi_sequel2 for Sequel II)
+#   SRR*              ONT R9.4.1 (SRA runs)  r941_prom_sup_g5014 (also fine for hac/fast reads;
+#                                            use r941_prom_hac_g360+g422 for Guppy 3/4 hac)
+#   *_simplex/_duplex ONT R10.4.1 (local)    r1041_e82_400bps_sup_v500 (match the Dorado
+#                                            version and sup/hac used for basecalling)
+# The old v1.0.10 image has no R10.4.1 model. Clair3 v2 bundles r1041 models plus the
+# hifi and r941 models above. v1 TensorFlow models do not work with v2.
+#
+# One-time setup on the HPC:
 #   cd $MYSCRATCH/workflows/ccdm-bnpan
 #   module load singularity/4.3.5-slurm
-#   singularity pull envs/containers/clair3.sif docker://hkubal/clair3:v1.0.10
-#   singularity exec envs/containers/clair3.sif ls /opt/models
-#   ls results/revisions/a8haps/*_sorted.bam | wc -l      # set --array=0-(N-1)
-#   sbatch scripts/slurm/revisions-a8clair3.slurm
-#
-# Set the models for your chemistry before running (defaults are guesses):
-#   MODEL_HIFI, MODEL_ONT_LOCAL (simplex/duplex), MODEL_ONT_SRA (SRR* runs).
+#   singularity pull envs/containers/clair3.sif docker://hkubal/clair3:latest
+#   singularity exec envs/containers/clair3.sif ls /opt/models    # confirm the names below
+#   zcat data/longreads/Insignia_simplex.fastq.gz | head -1       # note any basecaller version
+#   ls results/revisions/a8haps/*_sorted.bam | wc -l              # set --array=0-(N-1)
+#   sbatch --array=0 scripts/slurm/revisions-a8clair3.slurm       # one task first
+# If a different R10.4.1 model is needed (for example sup_v430), download it from
+# https://www.bio8.cs.hku.hk/clair3/clair3_models_rerio_pytorch/ into envs/clair3_models/
+# and set MODEL_ONT_LOCAL to its folder name; the script looks there first.
 
 #SBATCH --time=12:00:00
 #SBATCH --output=logs/a8clair3-%j-%a.out
@@ -49,8 +59,9 @@ MIN_MQ=20
 MIN_QUAL=20
 MIN_DP=10
 MODEL_HIFI="${MODEL_HIFI:-hifi_revio}"
-MODEL_ONT_LOCAL="${MODEL_ONT_LOCAL:-r1041_e82_400bps_sup_v500}"
-MODEL_ONT_SRA="${MODEL_ONT_SRA:-r941_prom_sup_g5014}"
+MODEL_ONT_LOCAL="${MODEL_ONT_LOCAL:-r1041_e82_400bps_sup_v500}"   # R10.4.1 simplex/duplex
+MODEL_ONT_SRA="${MODEL_ONT_SRA:-r941_prom_sup_g5014}"              # R9.4.1 SRA runs
+EXTRA_MODELS="$WF_DIR"/envs/clair3_models                          # optional extra model folders
 
 export SINGULARITY_CACHEDIR="$MYSCRATCH/.singularity"
 module load singularity/4.3.5-slurm
@@ -71,7 +82,8 @@ case "$SAMPLE" in
     SRR*)   PLATFORM=ont;  MODEL="$MODEL_ONT_SRA" ;;
     *)      PLATFORM=ont;  MODEL="$MODEL_ONT_LOCAL" ;;
 esac
-echo "Platform $PLATFORM, model $MODEL"
+if [[ -d "$EXTRA_MODELS/$MODEL" ]]; then MODEL_PATH="$EXTRA_MODELS/$MODEL"; else MODEL_PATH="/opt/models/$MODEL"; fi
+echo "Platform $PLATFORM, model $MODEL ($MODEL_PATH)"
 
 SAMTOOLS="singularity exec $SIF/varus.sif samtools"
 BCFTOOLS="singularity exec $SIF/varus.sif bcftools"
@@ -91,7 +103,7 @@ singularity exec -B "$WF_DIR" "$SIF"/clair3.sif /opt/bin/run_clair3.sh \
     --ref_fn="$REF" \
     --threads="$CPUS" \
     --platform="$PLATFORM" \
-    --model_path="/opt/models/$MODEL" \
+    --model_path="$MODEL_PATH" \
     --output="$OUT/clair3" \
     --sample_name="$SAMPLE" \
     --ctg_name="$CHR" \
