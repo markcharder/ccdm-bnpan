@@ -34,9 +34,11 @@ set -eo pipefail
 
 WF_DIR="$MYSCRATCH"/workflows/ccdm-bnpan
 BAM_DIR="$WF_DIR"/results/revisions/a8haps
-OUT_DIR="$WF_DIR"/results/revisions/a8forced
+# Override with environment variables to run a different site list into a different folder, e.g.
+#   A8_SITES=revisions-a8svs-forced-sites-v2.tsv A8_OUT=a8forced2 sbatch scripts/slurm/revisions-a8forced.slurm
+OUT_DIR="$WF_DIR"/results/revisions/"${A8_OUT:-a8forced}"
 REF="$WF_DIR"/data/pedigree/inputs/x5a-genome-renamed.fasta
-SITES="$WF_DIR"/R/outputs/revisions-a8svs-tiers-sites.tsv
+SITES="$WF_DIR"/R/outputs/"${A8_SITES:-revisions-a8svs-tiers-sites.tsv}"
 SIF="$WF_DIR"/envs/containers
 MIN_MQ=20
 SLURM_ARRAY_TASK_ID="${SLURM_ARRAY_TASK_ID:-0}"
@@ -68,7 +70,10 @@ $SAMTOOLS mpileup -f "$REF" -l "$BED" -q "$MIN_MQ" -Q 0 -B -d 100000 --ff 2308 "
       FNR == NR { alt[$1 ":" $2] = $4; ref[$1 ":" $2] = $3; seen[$1 ":" $2] = 0; next }
       { k = $1 ":" $2; if (!(k in alt)) next
         seen[k] = 1
-        s = $5; gsub(/\^./, "", s); gsub(/\$/, "", s); s = toupper(s)
+        s = $5; gsub(/\^./, "", s); gsub(/\$/, "", s)
+        # Remove indel annotations (+3ACG, -2TT) whose letters would otherwise be counted as bases.
+        while (match(s, /[+-][0-9]+/)) { n = substr(s, RSTART + 1, RLENGTH - 1) + 0; s = substr(s, 1, RSTART - 1) substr(s, RSTART + RLENGTH + n) }
+        s = toupper(s)
         nr = gsub(/[.,]/, "", s); na = gsub(alt[k], "", s); d = $4
         print run, $1, $2, ref[k], alt[k], d, nr, na, (d > 0 ? na / d : 0) }
       END { for (k in seen) if (!seen[k]) { split(k, a, ":"); print run, a[1], a[2], ref[k], alt[k], 0, 0, 0, 0 } }' "$SITES" - >> "$OUT"
