@@ -10,4 +10,9 @@ CHUNK=20                                      # samples per first-level merge (t
 SLIM=1                                        # 1 = drop FORMAT/GL, GP, XD, MAD at extraction (about 3x smaller and faster to merge); GT, DP, AD, GQ are kept
 SIF="$WF_DIR"/envs/containers
 BCFTOOLS="singularity exec --bind $MYSCRATCH $SIF/varus.sif bcftools"
-list_inputs() { ls "$IN_DIR"/*-"$KIND".vcf "$IN_DIR"/*-"$KIND".vcf.gz 2>/dev/null | sort; }
+# One entry per sample: the .vcf.gz if it exists, otherwise the plain .vcf. (find, not ls: ls exits non-zero when one glob has no match, which kills scripts using set -e.)
+list_inputs() {
+    { find "$IN_DIR" -maxdepth 1 -name "*-$KIND.vcf.gz"
+      find "$IN_DIR" -maxdepth 1 -name "*-$KIND.vcf" | while read -r f; do [[ -e "$f.gz" ]] || echo "$f"; done
+    } | sort
+}
