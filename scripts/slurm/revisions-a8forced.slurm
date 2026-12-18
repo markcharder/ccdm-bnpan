@@ -34,11 +34,13 @@ set -eo pipefail
 
 WF_DIR="$MYSCRATCH"/workflows/ccdm-bnpan
 BAM_DIR="$WF_DIR"/results/revisions/a8haps
-# Override with environment variables to run a different site list into a different folder, e.g.
-#   A8_SITES=revisions-a8svs-forced-sites-v2.tsv A8_OUT=a8forced2 sbatch scripts/slurm/revisions-a8forced.slurm
-OUT_DIR="$WF_DIR"/results/revisions/"${A8_OUT:-a8forced}"
+# Defaults: the 1,219-site list and the a8forced2 output folder. (The first run used revisions-a8svs-tiers-sites.tsv, 209 sites, into
+# a8forced.) Variables exported in the submitting shell are NOT passed to jobs on this system (SBATCH_EXPORT=NONE), so to change them
+# either edit the two defaults below or submit with:
+#   sbatch --export=ALL,A8_SITES=<file in R/outputs>,A8_OUT=<folder> scripts/slurm/revisions-a8forced.slurm
+OUT_DIR="$WF_DIR"/results/revisions/"${A8_OUT:-a8forced2}"
 REF="$WF_DIR"/data/pedigree/inputs/x5a-genome-renamed.fasta
-SITES="$WF_DIR"/R/outputs/"${A8_SITES:-revisions-a8svs-tiers-sites.tsv}"
+SITES="$WF_DIR"/R/outputs/"${A8_SITES:-revisions-a8svs-forced-sites-v2.tsv}"
 SIF="$WF_DIR"/envs/containers
 MIN_MQ=20
 SLURM_ARRAY_TASK_ID="${SLURM_ARRAY_TASK_ID:-0}"
@@ -55,6 +57,7 @@ BAM="${BAMS[$SLURM_ARRAY_TASK_ID]}"
 SAMPLE="$(basename "$BAM" _sorted.bam)"
 OUT="$OUT_DIR/$SAMPLE.tsv"
 echo "Sample: $SAMPLE ($BAM)"
+echo "Sites: $SITES ($(wc -l < "$SITES") lines); output: $OUT_DIR"
 
 SAMTOOLS="singularity exec -B $WF_DIR $SIF/varus.sif samtools"
 [[ -s "$REF.fai" ]] || $SAMTOOLS faidx "$REF" || true
